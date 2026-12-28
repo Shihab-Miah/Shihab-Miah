@@ -1,33 +1,116 @@
 <p align="center">
-  <img src="./banner.png" alt="Shihab Miah — Code. Automation. Data." width="100%" />
+  <img src="./banner.png" alt="Shihab Miah" width="100%" />
 </p>
 
-Hi, I'm **Shihab Miah**. I study **Global IT Engineering at Kyungsung University** in Busan, South Korea (`Class of 2030`).
+<p align="center">
+  <a href="https://www.linkedin.com/in/shihab-miah-925781280/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1100&color=9EC998&center=true&vCenter=true&width=680&lines=Global+IT+Engineering+%40+Kyungsung+University+%2730;Python+%C2%B7+TypeScript+%C2%B7+Kotlin+%C2%B7+Apps+Script;Building+useful+tools+on+%240+public+APIs" alt="Typing intro" />
+  </a>
+</p>
 
-I like building practical tools on tight budgets: open-source software that automates boring workflows, runs on free public APIs, and handles messy real-world data. Right now I'm focused on software engineering, applied AI, and quantitative data systems as I work toward engineering internships, research, and top graduate programs.
+<p align="center">
+  <img src="https://img.shields.io/badge/Busan%2C_South_Korea-131E1A?style=for-the-badge&logoColor=9EC998&labelColor=0B1110" alt="Busan" />
+  <img src="https://img.shields.io/badge/IELTS_Academic-7.5-738E5E?style=for-the-badge&labelColor=0B1110" alt="IELTS 7.5" />
+  <a href="https://www.linkedin.com/in/shihab-miah-925781280/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1110" alt="LinkedIn" />
+  </a>
+  <img src="https://img.shields.io/github/followers/Shihab-Miah?style=for-the-badge&color=86A873&labelColor=0B1110" alt="Followers" />
+</p>
 
-### Selected Projects
+---
 
-| Project | Stack | What it does |
-| :--- | :--- | :--- |
-| **[doomsblerg-terminal](https://github.com/Shihab-Miah/doomsblerg-terminal)** | Python, FastAPI, SQLite, JS/Canvas | Open-source financial and geospatial workstation built around $0 public APIs. Pure-Python quant math (DCF, WACC, Black-Scholes, technicals, VaR), an 8-agent multi-cloud LLM failover router, backtester + paper broker, and live AIS/ADS-B/USGS/NASA FIRMS feeds. |
-| **[google-antigravity-quota-watcher](https://github.com/Shihab-Miah/google-antigravity-quota-watcher)** | TypeScript, VS Code API, OAuth 2.0 | VS Code extension (`v1.0.3`) tracking AI model quotas live in the status bar, with linear-regression depletion forecasting, offline estimation fallback, threshold alerts, and Google Sheets logging. |
-| **[Client-Koi](https://github.com/Shihab-Miah/Client-Koi)** | React 18, Vite, Manifest V3, Apps Script | Chrome extension (`v7.1.2`) that turns public business listings into structured CSV/XLSX exports, backed by a serverless Google Apps Script OAuth and HMAC-SHA256 license layer. |
-| **[MoneyGraph](https://github.com/Shihab-Miah/MoneyGraph)** | Kotlin, Jetpack Compose, Room/SQLite | Offline-first Android personal finance manager using serialized `BigDecimal` accounting, multi-account ledgers, category budgets, AES-CBC encrypted `.mbak` backups, and PDF/CSV reports. |
-| **[Mobile-Hotspot-Sniffer](https://github.com/Shihab-Miah/Mobile-Hotspot-Sniffer)** | Android Dolphy Plugin, Jetpack Compose | Real-time packet inspector (`PacketShark`) dissecting Ethernet, IPv4/IPv6, ARP, TCP/UDP, ICMP, DNS, HTTP, and TLS SNI across hotspot clients, with Wireshark `.pcap` export. |
-| **[Daraz-Product-Scraper-Tool](https://github.com/Shihab-Miah/Daraz-Product-Scraper-Tool)** | Python, Playwright, GitHub Actions | Scheduled e-commerce tracker syncing product prices, ratings, and image-validated items directly to Google Sheets. |
-| **[Facebook-Automatic-AI-News-Scrapper---Publisher](https://github.com/Shihab-Miah/Facebook-Automatic-AI-News-Scrapper---Publisher)** | Google Apps Script, Gemini API, Make.com | Serverless RSS-to-Facebook pipeline running on Google Sheets triggers (`09:00-21:00` time gate), HTML cleaning via Gemini, Make.com publishing, and Discord webhook alerts. |
+### A bit about me
 
-I also build code-driven media and publishing pipelines in Python, FFmpeg, and GitHub Actions ([manhuwa-explainer-video-skill-for-antigravity](https://github.com/Shihab-Miah/manhuwa-explainer-video-skill-for-antigravity), [tomatoman-social-publishing-kb](https://github.com/Shihab-Miah/tomatoman-social-publishing-kb)).
+Hey, I'm **Shihab**! I'm studying **Global IT Engineering at Kyungsung University** in Busan, South Korea (`Class of 2030`).
 
-### Stack & Credentials
+I mostly build software to scratch my own itch: terminal tools that don't need a $30k subscription, small VS Code extensions that stop me from blowing through API quotas, Android apps that stay completely offline, and automation scripts that run free on GitHub Actions or Google Workspace. Most days I'm jumping between Python, TypeScript, and Kotlin, trying to ship things that work on cheap hardware and free-tier APIs.
 
-- **Languages:** Python, TypeScript, JavaScript, Kotlin, Google Apps Script, SQL
-- **Tools & Data:** FastAPI, React, Jetpack Compose, Room/SQLite, Playwright, GitHub Actions, REST APIs, OAuth 2.0, FFmpeg
-- **English:** IELTS Academic **7.5** (Listening 8.0, Reading 8.0, Writing 7.0, Speaking 6.5)
-- **Virtual Job Simulations:** J.P. Morgan Quantitative Research, Quantium Data Analytics, Deloitte Data Analytics
+Right now I'm preparing for software engineering, AI, and quant/data internships while aiming toward top graduate programs later on.
 
-### Connect
+---
 
-- LinkedIn: [linkedin.com/in/shihab-miah-925781280](https://www.linkedin.com/in/shihab-miah-925781280/)
-- Location: Busan, South Korea
+### What I've been building
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Shihab-Miah/doomsblerg-terminal">DoomsBlerg Terminal</a></h4>
+      <img src="https://img.shields.io/badge/Python-86A873?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-1F2F28?style=flat-square&logo=fastapi&logoColor=9EC998" />
+      <img src="https://github.com/Shihab-Miah/doomsblerg-terminal/actions/workflows/ci.yml/badge.svg" alt="CI" /><br /><br />
+      My attempt at a $0-budget financial terminal. Pure Python runs the math (DCF, WACC, Black-Scholes, RSI/MACD, VaR) because LLMs still mess up arithmetic. Eight cloud agents handle filings and bull/bear debates on top of live ship, flight, fire, and quake feeds.
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Shihab-Miah/google-antigravity-quota-watcher">Antigravity Quota Watcher</a></h4>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/VS_Code_API-1F2F28?style=flat-square" />
+      <img src="https://img.shields.io/badge/v1.0.3-738E5E?style=flat-square" /><br /><br />
+      Got tired of hitting model limits mid-session, so I wrote a VS Code status bar watcher. Fits linear regression over local usage to estimate burn rate, falls back offline, and logs history to Google Sheets over OAuth 2.0.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Shihab-Miah/MoneyGraph">MoneyGraph</a></h4>
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+      <img src="https://img.shields.io/badge/Jetpack_Compose-1F2F28?style=flat-square" />
+      <img src="https://img.shields.io/badge/SQLite-1F2F28?style=flat-square" /><br /><br />
+      Offline-first Android personal finance app. Zero cloud tracking. Stores balances as serialized <code>BigDecimal</code> strings to avoid float rounding bugs, with category budgets, PDF/CSV exports, and AES-CBC <code>.mbak</code> backups.
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Shihab-Miah/Client-Koi">Client Koi</a></h4>
+      <img src="https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Manifest_V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
+      <img src="https://img.shields.io/badge/Apps_Script-1F2F28?style=flat-square" /><br /><br />
+      Chrome extension side panel (<code>v7.1.2</code>) that organizes public local business listings into clean CSV/XLSX files. Runs licensing and OAuth on Google Apps Script with HMAC-SHA256 checks for offline fallback state.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Shihab-Miah/Mobile-Hotspot-Sniffer">PacketShark</a></h4>
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" />
+      <img src="https://img.shields.io/badge/PCAP-1F2F28?style=flat-square" />
+      <img src="https://img.shields.io/badge/Networking-738E5E?style=flat-square" /><br /><br />
+      Live packet analyzer plugin for Android Dolphy. Dissects Ethernet II, IPv4/IPv6, ARP, TCP/UDP, ICMP, DNS, HTTP, and TLS SNI across hotspot clients and saves Wireshark-ready <code>.pcap</code> captures.
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Shihab-Miah/Facebook-Automatic-AI-News-Scrapper---Publisher">News &amp; E-Commerce Bots</a></h4>
+      <img src="https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white" />
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-1F2F28?style=flat-square" /><br /><br />
+      Earlier automation tools: an Apps Script + Gemini 1.5 Flash + Make.com RSS publisher (Sheet-configured, Discord alerts) and a scheduled <a href="https://github.com/Shihab-Miah/Daraz-Product-Scraper-Tool">Daraz price tracker</a> syncing to Google Sheets.
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub>Also tinkering with code-driven FFmpeg video pipelines: <a href="https://github.com/Shihab-Miah/manhuwa-explainer-video-skill-for-antigravity">manhuwa-explainer-video-skill-for-antigravity</a> &middot; <a href="https://github.com/Shihab-Miah/tomatoman-social-publishing-kb">tomatoman-social-publishing-kb</a></sub>
+</p>
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img src="./stats.svg" alt="Shihab Miah GitHub Stats" height="205" />
+  &nbsp;
+  <img src="https://streak-stats.demolab.com?user=Shihab-Miah&hide_border=false&background=0B1110&border=738E5E&stroke=25332B&ring=9EC998&fire=86A873&currStreakNum=F4F7F4&sideNums=F4F7F4&currStreakLabel=9EC998&sideLabels=B8C8BC&dates=8FA094&border_radius=12" alt="GitHub Streak" height="205" />
+</p>
+
+---
+
+### Tools & Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,kotlin,react,tailwind,vite,fastapi,sqlite,playwright,git,githubactions,vscode,androidstudio,linux&perline=8&theme=dark" alt="Tech Stack Icons" />
+</p>
+
+---
+
+### Credentials
+
+- **IELTS Academic:** 7.5 overall (Listening 8.0, Reading 8.0, Writing 7.0, Speaking 6.5)
+- **Virtual job simulations:** J.P. Morgan Quantitative Research, Quantium Data Analytics, Deloitte Data Analytics
+
+<p align="center">
+  <sub>Always down to talk code, automation, or open-source ideas. Find me on <a href="https://www.linkedin.com/in/shihab-miah-925781280/">LinkedIn</a>.</sub>
+</p>
