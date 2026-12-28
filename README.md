@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./banner.png" alt="Shihab Miah" width="100%" />
+  <a href="https://github.com/Shihab-Miah">
+    <img src="./banner.png" alt="Shihab Miah" width="100%" />
+  </a>
 </p>
 
 <p align="center">
@@ -9,12 +11,18 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Busan%2C_South_Korea-131E1A?style=for-the-badge&logoColor=9EC998&labelColor=0B1110" alt="Busan" />
-  <img src="https://img.shields.io/badge/IELTS_Academic-7.5-738E5E?style=for-the-badge&labelColor=0B1110" alt="IELTS 7.5" />
+  <a href="#a-bit-about-me">
+    <img src="https://img.shields.io/badge/Busan%2C_South_Korea-131E1A?style=for-the-badge&logoColor=9EC998&labelColor=0B1110" alt="Busan" />
+  </a>
+  <a href="#credentials">
+    <img src="https://img.shields.io/badge/IELTS_Academic-7.5-738E5E?style=for-the-badge&labelColor=0B1110" alt="IELTS 7.5" />
+  </a>
   <a href="https://www.linkedin.com/in/shihab-miah-925781280/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1110" alt="LinkedIn" />
   </a>
-  <img src="https://img.shields.io/github/followers/Shihab-Miah?style=for-the-badge&color=86A873&labelColor=0B1110" alt="Followers" />
+  <a href="https://github.com/Shihab-Miah?tab=followers">
+    <img src="https://img.shields.io/github/followers/Shihab-Miah?style=for-the-badge&color=86A873&labelColor=0B1110" alt="Followers" />
+  </a>
 </p>
 
 ---
@@ -35,48 +43,48 @@ Right now I'm preparing for software engineering, AI, and quant/data internships
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Shihab-Miah/doomsblerg-terminal">DoomsBlerg Terminal</a></h4>
-      <img src="https://img.shields.io/badge/Python-86A873?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/FastAPI-1F2F28?style=flat-square&logo=fastapi&logoColor=9EC998" />
-      <img src="https://github.com/Shihab-Miah/doomsblerg-terminal/actions/workflows/ci.yml/badge.svg" alt="CI" /><br /><br />
+      <a href="https://github.com/Shihab-Miah/doomsblerg-terminal"><img src="https://img.shields.io/badge/Python-86A873?style=flat-square&logo=python&logoColor=white" alt="Python" /></a>
+      <a href="https://github.com/Shihab-Miah/doomsblerg-terminal"><img src="https://img.shields.io/badge/FastAPI-1F2F28?style=flat-square&logo=fastapi&logoColor=9EC998" alt="FastAPI" /></a>
+      <a href="https://github.com/Shihab-Miah/doomsblerg-terminal/actions/workflows/ci.yml"><img src="https://github.com/Shihab-Miah/doomsblerg-terminal/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br /><br />
       My attempt at a $0-budget financial terminal. Pure Python runs the math (DCF, WACC, Black-Scholes, RSI/MACD, VaR) because LLMs still mess up arithmetic. Eight cloud agents handle filings and bull/bear debates on top of live ship, flight, fire, and quake feeds.
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Shihab-Miah/google-antigravity-quota-watcher">Antigravity Quota Watcher</a></h4>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/VS_Code_API-1F2F28?style=flat-square" />
-      <img src="https://img.shields.io/badge/v1.0.3-738E5E?style=flat-square" /><br /><br />
+      <a href="https://github.com/Shihab-Miah/google-antigravity-quota-watcher"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></a>
+      <a href="https://github.com/Shihab-Miah/google-antigravity-quota-watcher"><img src="https://img.shields.io/badge/VS_Code_API-1F2F28?style=flat-square" alt="VS Code API" /></a>
+      <a href="https://github.com/Shihab-Miah/google-antigravity-quota-watcher"><img src="https://img.shields.io/badge/v1.0.3-738E5E?style=flat-square" alt="v1.0.3" /></a><br /><br />
       Got tired of hitting model limits mid-session, so I wrote a VS Code status bar watcher. Fits linear regression over local usage to estimate burn rate, falls back offline, and logs history to Google Sheets over OAuth 2.0.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Shihab-Miah/MoneyGraph">MoneyGraph</a></h4>
-      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-      <img src="https://img.shields.io/badge/Jetpack_Compose-1F2F28?style=flat-square" />
-      <img src="https://img.shields.io/badge/SQLite-1F2F28?style=flat-square" /><br /><br />
+      <a href="https://github.com/Shihab-Miah/MoneyGraph"><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" /></a>
+      <a href="https://github.com/Shihab-Miah/MoneyGraph"><img src="https://img.shields.io/badge/Jetpack_Compose-1F2F28?style=flat-square" alt="Jetpack Compose" /></a>
+      <a href="https://github.com/Shihab-Miah/MoneyGraph"><img src="https://img.shields.io/badge/SQLite-1F2F28?style=flat-square" alt="SQLite" /></a><br /><br />
       Offline-first Android personal finance app. Zero cloud tracking. Stores balances as serialized <code>BigDecimal</code> strings to avoid float rounding bugs, with category budgets, PDF/CSV exports, and AES-CBC <code>.mbak</code> backups.
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Shihab-Miah/Client-Koi">Client Koi</a></h4>
-      <img src="https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Manifest_V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
-      <img src="https://img.shields.io/badge/Apps_Script-1F2F28?style=flat-square" /><br /><br />
+      <a href="https://github.com/Shihab-Miah/Client-Koi"><img src="https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 18" /></a>
+      <a href="https://github.com/Shihab-Miah/Client-Koi"><img src="https://img.shields.io/badge/Manifest_V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Manifest V3" /></a>
+      <a href="https://github.com/Shihab-Miah/Client-Koi"><img src="https://img.shields.io/badge/Apps_Script-1F2F28?style=flat-square" alt="Apps Script" /></a><br /><br />
       Chrome extension side panel (<code>v7.1.2</code>) that organizes public local business listings into clean CSV/XLSX files. Runs licensing and OAuth on Google Apps Script with HMAC-SHA256 checks for offline fallback state.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Shihab-Miah/Mobile-Hotspot-Sniffer">PacketShark</a></h4>
-      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" />
-      <img src="https://img.shields.io/badge/PCAP-1F2F28?style=flat-square" />
-      <img src="https://img.shields.io/badge/Networking-738E5E?style=flat-square" /><br /><br />
+      <a href="https://github.com/Shihab-Miah/Mobile-Hotspot-Sniffer"><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android" /></a>
+      <a href="https://github.com/Shihab-Miah/Mobile-Hotspot-Sniffer"><img src="https://img.shields.io/badge/PCAP-1F2F28?style=flat-square" alt="PCAP" /></a>
+      <a href="https://github.com/Shihab-Miah/Mobile-Hotspot-Sniffer"><img src="https://img.shields.io/badge/Networking-738E5E?style=flat-square" alt="Networking" /></a><br /><br />
       Live packet analyzer plugin for Android Dolphy. Dissects Ethernet II, IPv4/IPv6, ARP, TCP/UDP, ICMP, DNS, HTTP, and TLS SNI across hotspot clients and saves Wireshark-ready <code>.pcap</code> captures.
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Shihab-Miah/Facebook-Automatic-AI-News-Scrapper---Publisher">News &amp; E-Commerce Bots</a></h4>
-      <img src="https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white" />
-      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-1F2F28?style=flat-square" /><br /><br />
+      <a href="https://github.com/Shihab-Miah/Facebook-Automatic-AI-News-Scrapper---Publisher"><img src="https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white" alt="Apps Script" /></a>
+      <a href="https://github.com/Shihab-Miah/Daraz-Product-Scraper-Tool"><img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" /></a>
+      <a href="https://github.com/Shihab-Miah/Daraz-Product-Scraper-Tool"><img src="https://img.shields.io/badge/GitHub_Actions-1F2F28?style=flat-square" alt="GitHub Actions" /></a><br /><br />
       Earlier automation tools: an Apps Script + Gemini 1.5 Flash + Make.com RSS publisher (Sheet-configured, Discord alerts) and a scheduled <a href="https://github.com/Shihab-Miah/Daraz-Product-Scraper-Tool">Daraz price tracker</a> syncing to Google Sheets.
     </td>
   </tr>
@@ -91,9 +99,13 @@ Right now I'm preparing for software engineering, AI, and quant/data internships
 ### GitHub Activity
 
 <p align="center">
-  <img src="./stats.svg" alt="Shihab Miah GitHub Stats" height="205" />
+  <a href="https://github.com/Shihab-Miah?tab=repositories">
+    <img src="./stats.svg" alt="Shihab Miah GitHub Stats" height="205" />
+  </a>
   &nbsp;
-  <img src="https://streak-stats.demolab.com?user=Shihab-Miah&hide_border=false&background=0B1110&border=738E5E&stroke=25332B&ring=9EC998&fire=86A873&currStreakNum=F4F7F4&sideNums=F4F7F4&currStreakLabel=9EC998&sideLabels=B8C8BC&dates=8FA094&border_radius=12" alt="GitHub Streak" height="205" />
+  <a href="https://github.com/Shihab-Miah">
+    <img src="https://streak-stats.demolab.com?user=Shihab-Miah&hide_border=false&background=0B1110&border=738E5E&stroke=25332B&ring=9EC998&fire=86A873&currStreakNum=F4F7F4&sideNums=F4F7F4&currStreakLabel=9EC998&sideLabels=B8C8BC&dates=8FA094&border_radius=12" alt="GitHub Streak" height="205" />
+  </a>
 </p>
 
 ---
@@ -101,7 +113,9 @@ Right now I'm preparing for software engineering, AI, and quant/data internships
 ### Tools & Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,kotlin,react,tailwind,vite,fastapi,sqlite,playwright,git,githubactions,vscode,androidstudio,linux&perline=8&theme=dark" alt="Tech Stack Icons" />
+  <a href="#tools--stack">
+    <img src="https://skillicons.dev/icons?i=py,ts,js,kotlin,react,tailwind,vite,fastapi,sqlite,html,css,git,githubactions,vscode,androidstudio,linux&perline=8&theme=dark" alt="Tech Stack Icons" />
+  </a>
 </p>
 
 ---
