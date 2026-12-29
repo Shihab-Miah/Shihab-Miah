@@ -89,11 +89,23 @@ Right now I'm preparing for software engineering, AI, and quant/data internships
       Earlier automation tools: an Apps Script + Gemini 1.5 Flash + Make.com RSS publisher (Sheet-configured, Discord alerts) and a scheduled <a href="https://github.com/Shihab-Miah/Daraz-Product-Scraper-Tool">Daraz price tracker</a> syncing to Google Sheets.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Shihab-Miah/fluidframe-motion-studio">FluidFrame Motion Studio</a></h4>
+      <a href="https://github.com/Shihab-Miah/fluidframe-motion-studio"><img src="https://img.shields.io/badge/Python-86A873?style=flat-square&logo=python&logoColor=white" alt="Python" /></a>
+      <a href="https://github.com/Shihab-Miah/fluidframe-motion-studio/actions/workflows/ci.yml"><img src="https://github.com/Shihab-Miah/fluidframe-motion-studio/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      <a href="https://www.agensi.io/skills/fluidframe-motion-studio"><img src="https://img.shields.io/badge/Agensi-Free_Skill-2F665E?style=flat-square" alt="Agensi" /></a><br /><br />
+      Zero-dependency motion direction &amp; physics skill for AI agents. Validates shot plans, computes frame-rate-independent springs and arc-length paths, builds BPM-synced cue sheets, and lints animation code for robotic tells.
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Shihab-Miah/manhuwa-explainer-video-skill-for-antigravity">Video &amp; Publishing Pipelines</a></h4>
+      <a href="https://github.com/Shihab-Miah/manhuwa-explainer-video-skill-for-antigravity"><img src="https://img.shields.io/badge/FFmpeg-1F2F28?style=flat-square" alt="FFmpeg" /></a>
+      <a href="https://github.com/Shihab-Miah/tomatoman-social-publishing-kb"><img src="https://img.shields.io/badge/GitHub_Actions-1F2F28?style=flat-square" alt="GitHub Actions" /></a><br /><br />
+      Code-driven vertical explainer video compositor with anti-blur framing, procedural audio, and cloud render workflows in Python + FFmpeg.
+    </td>
+  </tr>
 </table>
 
-<p align="center">
-  <sub>Also tinkering with code-driven FFmpeg video pipelines: <a href="https://github.com/Shihab-Miah/manhuwa-explainer-video-skill-for-antigravity">manhuwa-explainer-video-skill-for-antigravity</a> &middot; <a href="https://github.com/Shihab-Miah/tomatoman-social-publishing-kb">tomatoman-social-publishing-kb</a></sub>
-</p>
 
 ---
 
