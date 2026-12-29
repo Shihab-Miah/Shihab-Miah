@@ -94,7 +94,7 @@ Right now I'm preparing for software engineering, AI, and quant/data internships
       <h4><a href="https://github.com/Shihab-Miah/fluidframe-motion-studio">FluidFrame Motion Studio</a></h4>
       <a href="https://github.com/Shihab-Miah/fluidframe-motion-studio"><img src="https://img.shields.io/badge/Python-86A873?style=flat-square&logo=python&logoColor=white" alt="Python" /></a>
       <a href="https://github.com/Shihab-Miah/fluidframe-motion-studio/actions/workflows/ci.yml"><img src="https://github.com/Shihab-Miah/fluidframe-motion-studio/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-      <a href="https://www.agensi.io/skills/fluidframe-motion-studio"><img src="https://img.shields.io/badge/Agensi-Free_Skill-2F665E?style=flat-square" alt="Agensi" /></a><br /><br />
+      <a href="https://www.agensi.io/skills/fluidframe-motion-studio"><img src="https://img.shields.io/badge/Agensi-%244.99-2F665E?style=flat-square" alt="Agensi" /></a><br /><br />
       Zero-dependency motion direction &amp; physics skill for AI agents. Validates shot plans, computes frame-rate-independent springs and arc-length paths, builds BPM-synced cue sheets, and lints animation code for robotic tells.
     </td>
     <td width="50%" valign="top">
