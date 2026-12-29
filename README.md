@@ -45,7 +45,8 @@ Right now I'm preparing for software engineering, AI, and quant/data internships
       <h4><a href="https://github.com/Shihab-Miah/doomsblerg-terminal">DoomsBlerg Terminal</a></h4>
       <a href="https://github.com/Shihab-Miah/doomsblerg-terminal"><img src="https://img.shields.io/badge/Python-86A873?style=flat-square&logo=python&logoColor=white" alt="Python" /></a>
       <a href="https://github.com/Shihab-Miah/doomsblerg-terminal"><img src="https://img.shields.io/badge/FastAPI-1F2F28?style=flat-square&logo=fastapi&logoColor=9EC998" alt="FastAPI" /></a>
-      <a href="https://github.com/Shihab-Miah/doomsblerg-terminal/actions/workflows/ci.yml"><img src="https://github.com/Shihab-Miah/doomsblerg-terminal/actions/workflows/ci.yml/badge.svg" alt="CI" /></a><br /><br />
+      <a href="https://github.com/Shihab-Miah/doomsblerg-terminal/actions/workflows/ci.yml"><img src="https://github.com/Shihab-Miah/doomsblerg-terminal/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      <a href="https://www.agensi.io/skills/doomsblerg-terminal"><img src="https://img.shields.io/badge/Agensi-Free_Skill-86A873?style=flat-square" alt="Agensi Skill" /></a><br /><br />
       My attempt at a $0-budget financial terminal. Pure Python runs the math (DCF, WACC, Black-Scholes, RSI/MACD, VaR) because LLMs still mess up arithmetic. Eight cloud agents handle filings and bull/bear debates on top of live ship, flight, fire, and quake feeds.
     </td>
     <td width="50%" valign="top">
