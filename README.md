@@ -41,6 +41,17 @@ Right now I'm preparing for software engineering, AI, and quant/data internships
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h4><a href="https://github.com/Shihab-Miah/falsediff">FalseDiff</a> &nbsp;·&nbsp; Flagship Open-Source Tool</h4>
+      <a href="https://github.com/Shihab-Miah/falsediff"><img src="https://img.shields.io/badge/Python-3.10%2B-16181B?style=flat-square&logo=python&logoColor=34D399" alt="Python 3.10+" /></a>
+      <a href="https://github.com/Shihab-Miah/falsediff/actions/workflows/ci.yml"><img src="https://github.com/Shihab-Miah/falsediff/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      <a href="https://github.com/Shihab-Miah/falsediff"><img src="https://img.shields.io/badge/MCP-stdio_server-16181B?style=flat-square" alt="MCP Server" /></a>
+      <a href="https://github.com/Shihab-Miah/falsediff"><img src="https://img.shields.io/badge/SARIF-2.1.0-D63A2E?style=flat-square" alt="SARIF" /></a>
+      <a href="https://github.com/Shihab-Miah/falsediff/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-F5F1E8?style=flat-square" alt="MIT License" /></a><br /><br />
+      Zero-dependency deterministic CLI &amp; MCP server that catches silent AI failures inside <code>git diff</code> before commit: swallowed exceptions, broad catches around mutating I/O, deleted/tautological test assertions, removed auth/role/CSRF/HMAC guard families, hardcoded secret fallbacks, stub leaks, masked shell/CI exits, and out-of-scope edits.
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Shihab-Miah/doomsblerg-terminal">DoomsBlerg Terminal</a></h4>
       <a href="https://github.com/Shihab-Miah/doomsblerg-terminal"><img src="https://img.shields.io/badge/Python-86A873?style=flat-square&logo=python&logoColor=white" alt="Python" /></a>
