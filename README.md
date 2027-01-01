@@ -47,8 +47,21 @@ Right now I'm preparing for software engineering, AI, and quant/data internships
       <a href="https://github.com/Shihab-Miah/falsediff/actions/workflows/ci.yml"><img src="https://github.com/Shihab-Miah/falsediff/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
       <a href="https://github.com/Shihab-Miah/falsediff"><img src="https://img.shields.io/badge/MCP-stdio_server-16181B?style=flat-square" alt="MCP Server" /></a>
       <a href="https://github.com/Shihab-Miah/falsediff"><img src="https://img.shields.io/badge/SARIF-2.1.0-D63A2E?style=flat-square" alt="SARIF" /></a>
+      <a href="https://www.agensi.io/skills/falsediff-silent-ai-bug-diff-auditor"><img src="https://img.shields.io/badge/Agensi-Free_Skill-1F7A5C?style=flat-square" alt="Agensi Free Skill" /></a>
+      <a href="https://www.agensi.io/skills/falsediff-pro-framework-qa-review-pack"><img src="https://img.shields.io/badge/Agensi_Pro-%249.00-E8AC30?style=flat-square" alt="Agensi Pro" /></a>
       <a href="https://github.com/Shihab-Miah/falsediff/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-F5F1E8?style=flat-square" alt="MIT License" /></a><br /><br />
       Zero-dependency deterministic CLI &amp; MCP server that catches silent AI failures inside <code>git diff</code> before commit: swallowed exceptions, broad catches around mutating I/O, deleted/tautological test assertions, removed auth/role/CSRF/HMAC guard families, hardcoded secret fallbacks, stub leaks, masked shell/CI exits, and out-of-scope edits.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4><a href="https://github.com/Shihab-Miah/launchcut">LaunchCut</a> &nbsp;·&nbsp; Launch Video &amp; 48 kHz SFX Engine</h4>
+      <a href="https://github.com/Shihab-Miah/launchcut"><img src="https://img.shields.io/badge/Python-3.10%2B-14171C?style=flat-square&logo=python&logoColor=34D399" alt="Python 3.10+" /></a>
+      <a href="https://github.com/Shihab-Miah/launchcut/actions/workflows/ci.yml"><img src="https://github.com/Shihab-Miah/launchcut/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+      <a href="https://github.com/Shihab-Miah/launchcut/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Demo_Film-20s_MP4-34D399?style=flat-square" alt="Demo Film" /></a>
+      <a href="https://github.com/Shihab-Miah/launchcut"><img src="https://img.shields.io/badge/MCP-stdio_server-14171C?style=flat-square" alt="MCP Server" /></a>
+      <a href="https://github.com/Shihab-Miah/launchcut/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-F5F1E8?style=flat-square" alt="MIT License" /></a><br /><br />
+      Turns any <code>README.md</code> or storyboard JSON into multi-aspect launch videos (<code>4:5</code>, <code>9:16</code>, <code>16:9</code>) with procedural <code>48 kHz</code> stereo WAV SFX &amp; score mastered near <code>-16 LUFS</code> — pure Python, Pillow, NumPy, SciPy, and FFmpeg with zero paid video or audio APIs.
     </td>
   </tr>
   <tr>
