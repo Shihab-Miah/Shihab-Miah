@@ -65,6 +65,16 @@ Right now I'm preparing for software engineering, AI, and quant/data internships
     </td>
   </tr>
   <tr>
+    <td colspan="2" valign="top">
+      <h4><a href="https://github.com/Shihab-Miah/mockcompass">MockCompass</a> &nbsp;·&nbsp; Live Academic IELTS Platform</h4>
+      <a href="https://mockcompass.app/"><img src="https://img.shields.io/badge/Live-mockcompass.app-1A6B4A?style=flat-square" alt="Live Site" /></a>
+      <a href="https://github.com/Shihab-Miah/mockcompass"><img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" /></a>
+      <a href="https://github.com/Shihab-Miah/mockcompass"><img src="https://img.shields.io/badge/Cloudflare_D1-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare D1" /></a>
+      <a href="https://github.com/Shihab-Miah/mockcompass"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></a><br /><br />
+      Free, ad-free Academic IELTS practice platform with <strong>84 full mock tests</strong> (Series 1&ndash;21), mobile Split View Reading, synced Listening transcripts, timed Writing &amp; Speaking studios, SM-2 spaced-repetition flashcards, and <code>392</code> static SEO pages running on a $0/month Cloudflare Pages + Workers + D1 stack.
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Shihab-Miah/doomsblerg-terminal">DoomsBlerg Terminal</a></h4>
       <a href="https://github.com/Shihab-Miah/doomsblerg-terminal"><img src="https://img.shields.io/badge/Python-86A873?style=flat-square&logo=python&logoColor=white" alt="Python" /></a>
