@@ -143,6 +143,10 @@ Right now I'm preparing for software engineering, AI, and quant/data internships
 
 ---
 
+### Flagship Open-Source Tool
+
+- **[skillcheck](https://github.com/Shihab-Miah/skillcheck)** (`Python`, `MIT`, `5/5 CI passing`) &mdash; Zero-dependency security &amp; prompt-injection scanner for `SKILL.md`, `CLAUDE.md`, `AGENTS.md`, Cursor rules, and `mcp.json`. 24 static rules covering Trojan Source/hidden Unicode, prompt injection, secret exfiltration, `curl | bash`, and unpinned MCP servers. Outputs text, JSON, SARIF 2.1.0, and GitHub annotations.
+
 ### Open-Source Contributions
 
 - **[study8677/repobrain#569](https://github.com/study8677/repobrain/pull/569)** (`★1.4k`, Python, **Merged**) &mdash; Normalized C# `global using` directives, bumped persisted `GROUPING_VERSION` to `v8`, and added same-HEAD migration &amp; settings-isolation regression tests (`10/10` CI passing).
