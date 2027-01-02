@@ -143,6 +143,13 @@ Right now I'm preparing for software engineering, AI, and quant/data internships
 
 ---
 
+### Open-Source Contributions
+
+- **[study8677/repobrain#569](https://github.com/study8677/repobrain/pull/569)** (`★1.3k`, Python) &mdash; Normalized C# `global using` directives in import identities with unit &amp; knowledge-graph regression tests (`10/10` CI passing).
+- **[study8677/architecture-copilot#508](https://github.com/study8677/architecture-copilot/pull/508)** (`Python`) &mdash; Excluded generated `*.egg-info` directories from repository inventory with order-independent JSON/Markdown tests (`4/4` CI passing).
+
+---
+
 ### GitHub Activity
 
 <p align="center">
