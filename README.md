@@ -146,7 +146,7 @@ Right now I'm preparing for software engineering, AI, and quant/data internships
 ### Open-Source Contributions
 
 - **[study8677/repobrain#569](https://github.com/study8677/repobrain/pull/569)** (`★1.4k`, Python, **Merged**) &mdash; Normalized C# `global using` directives, bumped persisted `GROUPING_VERSION` to `v8`, and added same-HEAD migration &amp; settings-isolation regression tests (`10/10` CI passing).
-- **[study8677/architecture-copilot#517](https://github.com/study8677/architecture-copilot/pull/517)** (Python) &mdash; Added stdlib `ast` check in `check_quality.py` to detect accidentally nested `test_*` definitions without executing inspected files (`4/4` CI passing).
+- **[study8677/architecture-copilot#517](https://github.com/study8677/architecture-copilot/pull/517)** (Python, **Merged**) &mdash; Added stdlib `ast` check in `check_quality.py` to detect accidentally nested `test_*` definitions without executing inspected files (`4/4` CI passing).
 - **[study8677/architecture-copilot#508](https://github.com/study8677/architecture-copilot/pull/508)** (Python) &mdash; Excluded generated `*.egg-info` directories from repository inventory with order-independent JSON/Markdown tests (`4/4` CI passing). (`4/4` CI passing).
 
 ---
